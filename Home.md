@@ -9,6 +9,8 @@ I'm assuming you know what a peer controller is, if not see [this page](peer_con
 
 As mentioned earlier you can assign controllers by hand or by script. By hand is useful for exploring in an interactive session, and it's a simple as this:
 
+### Assignment by hand
+[Assignment by hand](assignment_by_hand) takes up a lot of space, so click here if it interests you, or scroll down to see how to do it via a script.
 
 
 ### Scripted Assignment
