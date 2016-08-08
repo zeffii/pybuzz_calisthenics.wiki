@@ -96,3 +96,26 @@ def OnTick():
 
 # .....
 ```
+and auto assignmen and renaming:
+
+```python
+def assign_utrk9(name, start_index):
+    utrk1 = GetMachine(name)
+    params = [
+        'offset', 3, 
+        'note', 5,
+        'smp', 6,
+        'vol', 7,
+        'pan', 8,
+        'p1', 9,
+        'p1v', 10,
+        'p2', 11,
+        'p2v',12
+    ]
+    params = format_params(params)
+    for idx, (k, v) in enumerate(params):
+        peerCtrlIndex = idx + start_index
+        SetPeerCtrlTarget(peerCtrlIndex, utrk1, 2, v)
+        SetPeerCtrlName(peerCtrlIndex, k)
+        print(idx, k, v)
+```
