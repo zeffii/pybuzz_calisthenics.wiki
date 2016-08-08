@@ -1,7 +1,7 @@
 1. double click the pybuzz machine in Machine View
 2. (wait for first load.. may take several seconds)
 3. the first 16 slots (0..15) are visible in Bank 01.
-4. to assign a slot, click on the `(000) Unnamed: No Assignment _ _ _ _ _ _ _ x` button  
+4. to assign a slot, click on the `(000) Unnamed: No Assign _ _ _ _ _ _ _ x` button  
    ![image](https://cloud.githubusercontent.com/assets/619340/17482554/9e09a392-5d82-11e6-9894-bc65efc5936e.png)
 
 
