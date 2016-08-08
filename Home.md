@@ -35,7 +35,7 @@ def SetPeerCtrlTarget(assignment_index, machine_reference, section, parameter_in
     assignment_index:  0 .. 256
     machine_reference: which machine to assign to, 
                        obtain by:     ref = GetMachine("DesiredMachineName")
-    section:           Each machine has two sections, 0 = global, 1 = track
+    section:           Each machine has two sections, 1 = global, 2 = track
     parameter_index:   starting from 0 this index points at which parameter you which to control.
                        for example: using Utrk if you want to control a note, then you parameter_index = 5 
     '''
@@ -46,7 +46,7 @@ def SetPeerCtrlTarget(assignment_index, machine_reference, section, parameter_in
 
 _SendPeerCtrlChange_ takes 3 arguments: `assignment_index, track, parameter_value)`.
 
-Assignment index refers to the assignment made by hand or by the  script using SetPeerCtrlTarget, simply means "where am i sending this command to". The track is 0 (or ignored) if you are working with global parameters, and is 0 .. 16 if you are working with a track (ie those things which are to the right of the Global parameters), and you can send the command change to any of the available tracks.
+Assignment index refers to the assignment made by hand or by the  script using SetPeerCtrlTarget, simply means "where am i sending this command to". The track is `1` if you are working with global parameters, and is `2` if you are working with a track (ie those things which are to the right of the Global parameters), and you can send the command change to any of the available tracks.
 
 ### Abstractions
 
