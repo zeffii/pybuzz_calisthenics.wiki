@@ -36,7 +36,7 @@ _note = 5
 SetPeerCtrlTarget(0, utrk1, 1, _note)
 
 ```
-if SetPeerCtrlTarget was defined in Python its signature might look like this:
+if _SetPeerCtrlTarget_ was defined in Python its signature might look like this:
 
 ```python
 def SetPeerCtrlTarget(assignment_index, machine reference, section, parameter_index):
