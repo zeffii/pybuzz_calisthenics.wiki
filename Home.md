@@ -36,5 +36,18 @@ _note = 5
 SetPeerCtrlTarget(0, utrk1, 1, _note)
 
 ```
+if SetPeerCtrlTarget was defined in Python its signature might look like this:
 
+```python
+def SetPeerCtrlTarget(assignment_index, machine reference, section, parameter_index):
+    '''
+    assignment_index:  0 .. 256
+    machine_reference: which machine to assign to, 
+                       obtain by:     ref = GetMachine("DesiredMachineName")
+    section:           Each machine has two sections, 0 = global, 1 = track
+    parameter_index:   starting from 0 this index points at which parameter you which to control.
+                       for example: using Utrk if you want to control a note, then you parameter_index = 5 
+    '''
+    ...
+```
 
