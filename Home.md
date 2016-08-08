@@ -10,7 +10,7 @@ I'm assuming you know what a peer controller is, if not see [this page](peer_con
 As mentioned earlier you can assign controllers by hand or by script. By hand is useful for exploring in an interactive session, and it's a simple as this:
 
 ### Assignment by hand
-[Assignment by hand](assignment_by_hand) takes up a lot of space due to images, so click the link if it interests you, but you're probably going to want to ignore it use the scripting method instead.
+[Assignment by hand](assignment_by_hand) takes up a lot of space due to images, so click the link if it interests you, but you're probably going to want to skip it for now and use the scripting method instead (that's after-all the point of pubuzz).
 
 
 ### Scripted Assignment
