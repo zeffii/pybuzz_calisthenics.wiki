@@ -39,3 +39,60 @@ def SetPeerCtrlTarget(assignment_index, machine_reference, section, parameter_in
     ...
 ```
 
+### Sending peer control changes
+
+_SendPeerCtrlChange_ takes 3 arguments: `assignment_index, track, parameter_value)`.
+
+Assignment index refers to the assignment made by hand or by the  script using SetPeerCtrlTarget, simply means "where am i sending this command to". The track is 0 (or ignored) if you are working with global parameters, and is 0 .. 16 if you are working with a track (ie those things which are to the right of the Global parameters), and you can send the command change to any of the available tracks.
+
+### Abstractions
+
+The above is simply, but deceptively powerful. It allows for nice abstractions and consequently new expressive approaches. For example I made a small UTRK interface..
+
+```python
+# need random to do anything useful :)
+
+import sys
+sys.path.append(r'C:\Python24\Lib')  # import from local 2.4 version
+
+import random
+from buzz import *
+
+def utrk_mixin(SPCC):
+
+    def utrk9p(trk=0, offset=None, note=None, smp=None, vol=None, pan=None, p1=None, p1val=None, p2=None, p2val=None):
+        ''' 
+        UTRK communication function, expects assignments of:
+
+            [offset, note, sample, vol, pan, param1, param1_val, param2, param_val]
+            ....     ...   ..      ..   ..   ..      ....        ..      ....
+
+        '''
+        for assignment_idx, param in enumerate([offset, note, smp, vol, pan, p1, p1val, p2, p2val]):
+            if not (param is None): 
+                SPCC(assignment_idx, trk, param)
+
+    return utrk9p
+
+utrk9p = utrk_mixin(SendPeerCtrlChange)
+
+# on some tick
+
+def OnTick():
+
+    global trigger,tick,tpb
+    if (trigger != NOTE_NO):
+
+        # Example 1
+        trigger_explicits = [0, 2, 4, 6, 8, 10, 12, 14]
+        if (tick in trigger_explicits):
+
+            trk = random_choice([0,1,2,3])
+            wave_idx = 0
+            # trigger randomly on tracks 0..3, with sample 0, note 65 (c-5)
+            utrk9p(trk=trk, note=65, smp=wave_idx)   
+
+        tick += 1
+
+# .....
+```
