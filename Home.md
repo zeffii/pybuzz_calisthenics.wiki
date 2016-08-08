@@ -1,4 +1,4 @@
-Welcome to the pybuzz_calisthenics wiki! (the pybuzz manual I wish I had)
+Welcome to the pybuzz_calisthenics wiki! (the pybuzz manual I wish I had - most of this content is not coherent)
 
 # Pybuzz
 
