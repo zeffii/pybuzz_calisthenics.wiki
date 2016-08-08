@@ -1,5 +1,3 @@
-### Assignment by hand
-
 1. double click the pybuzz machine in Machine View
 2. (wait for first load.. may take several seconds)
 3. the first 16 slots (0..15) are visible in Bank 01.
