@@ -39,7 +39,7 @@ SetPeerCtrlTarget(0, utrk1, 1, _note)
 if _SetPeerCtrlTarget_ was defined in Python its signature might look like this:
 
 ```python
-def SetPeerCtrlTarget(assignment_index, machine reference, section, parameter_index):
+def SetPeerCtrlTarget(assignment_index, machine_reference, section, parameter_index):
     '''
     assignment_index:  0 .. 256
     machine_reference: which machine to assign to, 
